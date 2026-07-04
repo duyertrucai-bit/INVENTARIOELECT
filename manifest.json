@@ -1,0 +1,19 @@
+{
+  "name": "ERP Inventario - Grupo WEDM",
+  "short_name": "Inventario WEDM",
+  "description": "Gestión de inventario, traslados, compras y bodegas de Grupo WEDM",
+  "id": "/ERP_INVENTARIO/inventario.html",
+  "start_url": "./inventario.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#1a237e",
+  "theme_color": "#1a237e",
+  "orientation": "portrait-primary",
+  "lang": "es",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
